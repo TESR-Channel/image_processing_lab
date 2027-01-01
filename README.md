@@ -6,7 +6,7 @@
 
 **Tune OpenCV in the browser, then take the Python code straight to your edge device**
 
-Thai Embedded System and Robotics (TESR) · MIT License · **v1.2.1** (shown in the page header and written into every generated script)
+Thai Embedded System and Robotics (TESR) · MIT License · **v1.3.0** (shown in the page header and written into every generated script)
 
 ### 🔗 เปิดใช้งานได้เลย · Open the Lab
 
